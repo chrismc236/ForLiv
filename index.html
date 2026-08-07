@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<meta name="description" content="A little corner of the internet made just for you.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ambient animated background -->
+<div class="aurora" aria-hidden="true">
+  <div class="aurora-blob blob-1"></div>
+  <div class="aurora-blob blob-2"></div>
+  <div class="aurora-blob blob-3"></div>
+</div>
+<div class="stars" aria-hidden="true"></div>
+<div id="floating-hearts" class="floating-hearts" aria-hidden="true"></div>
+
+<!-- Side progress dots -->
+<nav class="dot-nav" aria-label="Section navigation">
+  <a href="#hero" class="dot active" data-label="Hello"></a>
+  <a href="#timer" class="dot" data-label="Us, counting"></a>
+  <a href="#reasons" class="dot" data-label="Reasons"></a>
+  <a href="#envelopes" class="dot" data-label="Open when..."></a>
+  <a href="#gallery" class="dot" data-label="Gallery"></a>
+  <a href="#bucketlist" class="dot" data-label="Someday"></a>
+  <a href="#music" class="dot" data-label="Our songs"></a>
+  <a href="#timeline" class="dot" data-label="Timeline"></a>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section id="hero" class="section hero">
+    <p class="eyebrow">a small website, for one very specific person</p>
+    <h1 class="hero-title">Hi Beautiful <span class="heart-pop">❤️</span></h1>
+    <p class="hero-sub">I built you something that will never really be finished — a little like how I feel about you.</p>
+    <a href="#timer" class="scroll-cue" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- LIVE TIMER -->
+  <section id="timer" class="section">
+    <p class="eyebrow">since the day it began</p>
+    <h2 class="section-title">Us, counting</h2>
+
+    <div class="glass timer-card">
+      <div class="timer-grid">
+        <div class="timer-unit"><span class="timer-num" id="t-years">00</span><span class="timer-label">years</span></div>
+        <div class="timer-unit"><span class="timer-num" id="t-months">00</span><span class="timer-label">months</span></div>
+        <div class="timer-unit"><span class="timer-num" id="t-days">00</span><span class="timer-label">days</span></div>
+        <div class="timer-unit"><span class="timer-num" id="t-hours">00</span><span class="timer-label">hours</span></div>
+        <div class="timer-unit"><span class="timer-num" id="t-mins">00</span><span class="timer-label">mins</span></div>
+        <div class="timer-unit"><span class="timer-num" id="t-secs">00</span><span class="timer-label">secs</span></div>
+      </div>
+      <p class="timer-footnote" id="timer-footnote">and counting, always.</p>
+    </div>
+  </section>
+
+  <!-- REASONS GENERATOR -->
+  <section id="reasons" class="section">
+    <p class="eyebrow">001 of 100, chosen at random</p>
+    <h2 class="section-title">Reasons I love you</h2>
+    <p class="section-sub">There are a hundred of these hiding in the code. Tap the card, or the button, as many times as you like.</p>
+
+    <div class="glass reason-card" id="reason-card" tabindex="0" role="button" aria-live="polite" aria-label="Tap for a new reason I love you">
+      <span class="reason-index" id="reason-index">#1</span>
+      <p class="reason-text" id="reason-text">Loading a reason...</p>
+    </div>
+    <button class="btn-primary" id="reason-btn">Give me another reason</button>
+  </section>
+
+  <!-- ENVELOPES -->
+  <section id="envelopes" class="section">
+    <p class="eyebrow">for whenever you need it</p>
+    <h2 class="section-title">Open when...</h2>
+    <p class="section-sub">Four little envelopes. Open the one that matches your moment.</p>
+
+    <div class="envelope-grid">
+      <button class="envelope" data-msg="sad">
+        <span class="envelope-icon">💌</span>
+        <span class="envelope-title">you're sad</span>
+      </button>
+      <button class="envelope" data-msg="miss">
+        <span class="envelope-icon">💌</span>
+        <span class="envelope-title">you miss me</span>
+      </button>
+      <button class="envelope" data-msg="smile">
+        <span class="envelope-icon">💌</span>
+        <span class="envelope-title">you need to smile</span>
+      </button>
+      <button class="envelope" data-msg="anniversary">
+        <span class="envelope-icon">💌</span>
+        <span class="envelope-title">our anniversary</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ENVELOPE MODAL -->
+  <div class="modal-overlay" id="envelope-modal" aria-hidden="true">
+    <div class="glass modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-text" id="modal-text"></p>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <p class="eyebrow">our little archive</p>
+    <h2 class="section-title">Gallery</h2>
+    <p class="section-sub">Drop your photos into the <code>images</code> folder and list them in <code>script.js</code> — see the README for the two-minute how-to.</p>
+
+    <div class="gallery-grid" id="gallery-grid"></div>
+  </section>
+
+  <!-- BUCKET LIST -->
+  <section id="bucketlist" class="section">
+    <p class="eyebrow">things we haven't done yet</p>
+    <h2 class="section-title">Someday, together</h2>
+    <p class="section-sub">Check them off as we go. It's saved on this device only.</p>
+
+    <div class="glass bucketlist-card">
+      <ul class="bucket-list" id="bucket-list"></ul>
+      <div class="bucket-progress">
+        <div class="bucket-progress-track">
+          <div class="bucket-progress-fill" id="bucket-progress-fill"></div>
+        </div>
+        <span id="bucket-progress-label">0 of 0 done</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOTIFY -->
+  <section id="music" class="section">
+    <p class="eyebrow">the soundtrack</p>
+    <h2 class="section-title">Our songs</h2>
+
+    <div class="glass spotify-card">
+      <iframe
+        style="border-radius:16px"
+        src="https://open.spotify.com/embed/playlist/2TDhA0QKXZ8z7BclhTaKYj?utm_source=generator&si=e996932aeb564fb0" 
+        width="100%"
+        height="352"
+        frameBorder="0"
+        allowfullscreen=""
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy"
+        title="Our playlist">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="section">
+    <p class="eyebrow">how we got here</p>
+    <h2 class="section-title">Timeline of memories</h2>
+
+    <div class="timeline" id="timeline-list"></div>
+  </section>
+
+  <!-- FOOTER / SECRET HEART -->
+  <footer class="footer">
+    <div class="footer-heart-wrap">
+      <button class="secret-heart" id="secret-heart" aria-label="A small secret">🤍</button>
+    </div>
+    <p class="footer-text">This page will never be finished, because my love for you keeps growing.</p>
+    <p class="footer-tiny">made with too many feelings and not enough sleep</p>
+  </footer>
+
+</main>
+
+<!-- SECRET MESSAGE MODAL -->
+<div class="modal-overlay" id="secret-modal" aria-hidden="true">
+  <div class="glass modal-card secret-card" role="dialog" aria-modal="true" aria-labelledby="secret-title">
+    <button class="modal-close" id="secret-close" aria-label="Close">✕</button>
+    <span class="secret-emoji">✨</span>
+    <h3 class="modal-title" id="secret-title">You found it.</h3>
+    <p class="modal-text" id="secret-text"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
