@@ -140,8 +140,7 @@ const envelopeMessages = {
   }
 };
 
-// --- Gallery photos. Drop image files into the /images folder, then list
-// them here. "caption" is optional — delete the line if you don't want one. ---
+
 const galleryPhotos = [
   { src: "images/WhatsApp Image 2026-10-11 at 12.25.32.jpeg" },
   { src: "images/WhatsApp Image 2026-10-11 at 12.25.32 (1).jpeg" },
