@@ -143,9 +143,23 @@ const envelopeMessages = {
 // --- Gallery photos. Drop image files into the /images folder, then list
 // them here. "caption" is optional — delete the line if you don't want one. ---
 const galleryPhotos = [
-  // { src: "images/photo1.jpg", caption: "Our first trip together" },
-  // { src: "images/photo2.jpg", caption: "That rainy afternoon" },
-  // { src: "images/photo3.jpg", caption: "Your favourite coffee shop" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.32.jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.32 (1).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.32 (2).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.32 (3).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.33.jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.33 (1).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.33 (2).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.33 (3).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.33 (4).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.33 (5).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.25.38.jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.34.29.jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.34.29 (1).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.34.30.jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.34.30 (1).jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.34.34.jpeg" },
+  { src: "images/WhatsApp Image 2026-10-11 at 12.34.34 (1).jpeg" },
 ];
 
 // --- Bucket list. Add or remove lines freely. ---
